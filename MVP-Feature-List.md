@@ -18,7 +18,7 @@ Boombox, a Spotify clone, is a website for users to listen to songs and make cus
 * All users can view playlists.
 
 ## 3. Search
-* All users can search for songs.
+* All users can search for songs and playlists.
 
 ## 4. Continuous play while using site.
 * A song being played by a logged-in user will continue to play while they are using the site.
