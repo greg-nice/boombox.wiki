@@ -7,8 +7,8 @@ Boombox, a Spotify clone, is a website for users to listen to songs and make cus
 * Users can sign up, log in, and log out.
 * Users can use a demo login to try the site.
 * Users can't use certain features without logging in (like listening to songs and creating custom playlists).
-* Logged-in users are directed to their profile page which displays their custom playlists.
-* Logged-out users are directed to a page displaying built-in playlists.
+* Logged-in users are directed to the home page which displays their custom playlists.
+* Logged-out users are directed to an alternate home page displaying built-in playlists.
 
 ## 2. Songs/playlists
 
