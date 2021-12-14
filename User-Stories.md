@@ -5,9 +5,7 @@ As a Project Manager, I want to see a completed Readme file so that I can unders
 - [ ] Readme located at the root of your project has been updated with info from the wiki.  
 See https://github.com/adamLovettApps/JamOut/blob/main/README.md for an example. 
 
-
 ***
-
 
 ***Replace default favicon File***
 **User Story**
@@ -101,11 +99,37 @@ As a User, I would like to see at least basic styling on the signup and login fo
 ***
 
 Create User Story for Feature A
+***Creating a Playlist***
+**User Story**
+**Acceptance Criteria**
+
 Read User Story for Feature A
+***Viewing a Playlist***
+**User Story**
+**Acceptance Criteria**
+
+**Playing a Song**
+**User Story**
+**Acceptance Criteria**
+
 Update User Story for Feature A
+***Editing a Playlist**
+**User Story**
+**Acceptance Criteria**
+
 Delete User Story for Feature A
+***Deleting a Playlist***
+**User Story**
+**Acceptance Criteria**
+
+***
 
 Create User Story for Feature B
+
+***Viewing a Playlist***
+**User Story**
+**Acceptance Criteria**
+
 Read User Story for Feature B
 Update User Story for Feature B
 Delete User Story for Feature B
