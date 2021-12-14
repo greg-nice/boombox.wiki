@@ -108,7 +108,7 @@ Read User Story for Feature A
 **User Story**
 **Acceptance Criteria**
 
-**Playing a Song**
+***Playing a Song***
 **User Story**
 **Acceptance Criteria**
 
