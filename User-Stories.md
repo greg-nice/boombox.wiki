@@ -100,19 +100,19 @@ As a User, I would like to see at least basic styling on the signup and login fo
 
 ## Songs/playlists
 
-***Loading a Song***
-**User Story**
-**Acceptance Criteria**
-
-***Playing/Pausing a Song***
-**User Story**
-**Acceptance Criteria**
-
 ***Creating a Playlist***
 **User Story**
 **Acceptance Criteria**
 
 ***Viewing a Playlist***
+**User Story**
+**Acceptance Criteria**
+
+***Playing a Song/Playlist***
+**User Story**
+**Acceptance Criteria**
+
+***Pausing a Song***
 **User Story**
 **Acceptance Criteria**
 
