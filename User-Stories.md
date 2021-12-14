@@ -126,14 +126,12 @@ As a User, I would like to see at least basic styling on the signup and login fo
 
 ***
 
-Create User Story for Feature B
+## Search
 
-***Viewing a Playlist***
+***Searching for Songs/Playlists***
 **User Story**
 **Acceptance Criteria**
 
-Read User Story for Feature B
-Update User Story for Feature B
-Delete User Story for Feature B
+
 
 
