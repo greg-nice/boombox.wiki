@@ -98,26 +98,28 @@ As a User, I would like to see at least basic styling on the signup and login fo
 
 ***
 
-Create User Story for Feature A
+## Songs/playlists
+
+***Loading a Song***
+**User Story**
+**Acceptance Criteria**
+
+***Playing/Pausing a Song***
+**User Story**
+**Acceptance Criteria**
+
 ***Creating a Playlist***
 **User Story**
 **Acceptance Criteria**
 
-Read User Story for Feature A
 ***Viewing a Playlist***
 **User Story**
 **Acceptance Criteria**
 
-***Playing a Song***
+***Editing a Playlist***
 **User Story**
 **Acceptance Criteria**
 
-Update User Story for Feature A
-***Editing a Playlist**
-**User Story**
-**Acceptance Criteria**
-
-Delete User Story for Feature A
 ***Deleting a Playlist***
 **User Story**
 **Acceptance Criteria**
