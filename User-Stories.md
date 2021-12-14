@@ -102,27 +102,48 @@ As a User, I would like to see at least basic styling on the signup and login fo
 
 ***Creating a Playlist***
 **User Story**
+As a logged-in user, I want to be able to create a new custom Playlist by clicking a "Create Playlist" button.
 **Acceptance Criteria**
+- [ ] A link/button appears in the home page titled "Create Playlist".
+- [ ] On click, the button causes a new playlist to be created and displayed on the home page.
 
 ***Viewing a Playlist***
 **User Story**
+As a logged-in user, I want to be able to view a custom playlist by clicking a link in my list of playlists. 
 **Acceptance Criteria**
+- [ ] The home page includes a list of my playlists.
+- [ ] Clicking a playlist link in my list of playlists causes the detail page for that playlist to be displayed.
 
-***Playing a Song/Playlist***
+***Playing a Song***
 **User Story**
+As a logged-in user, I want to be able to play a song by clicking a "play" button any time I am able to view the song.
 **Acceptance Criteria**
+- [ ] A play button is displayed for each song in a playlist.
+- [ ] Clicking the play button causes the song player to play the song.
 
 ***Pausing a Song***
 **User Story**
+As a logged-in user, when I am playing a song I want to be able to click a "pause" button that will pause the playing of the song.
 **Acceptance Criteria**
+- [ ] When the song is playing, clicking a pause button in the song player causes the song to pause.
 
-***Editing a Playlist***
+***Adding a Song to Playlist***
 **User Story**
+As a logged-in user, when I am viewing a song/playlist I want to be able to add a song to one of my custom playlists.
 **Acceptance Criteria**
+- [ ] When a song can be viewed, I can click a button that displays a drop-down menu listing my playlists and can select the playlist to which I want to add the song.
+
+***Deleting a Song from Playlist***
+**User Story**
+As a logged-in user, when I am viewing a custom playlist I want to be able to delete a song.
+**Acceptance Criteria**
+- [ ] When viewing songs in my playlist, I can click a button that displays a drop-down menu allowing me to delete the song.
 
 ***Deleting a Playlist***
 **User Story**
+As a logged-in user, I want to be able to delete my playlist.
 **Acceptance Criteria**
+- [ ] When viewing my playlist or from my list of playlists, I can click a button that displays a drop-down menu allowing me to delete the playlist.
 
 ***
 
@@ -130,7 +151,10 @@ As a User, I would like to see at least basic styling on the signup and login fo
 
 ***Searching for Songs/Playlists***
 **User Story**
+As a user, I want to be able to use a search box to search for songs and playlists.
 **Acceptance Criteria**
+- [ ] I can enter search terms in a search box and the browser will display matching songs and playlists.
+- [ ] I can view matching songs and playlists by clicking the displayed results.
 
 
 
