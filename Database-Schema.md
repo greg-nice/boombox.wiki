@@ -1,1 +1,1 @@
-![](https://media.discordapp.net/attachments/920418592820957228/920530254538367006/Screen_Shot_2021-12-14_at_8.18.16_PM.png?width=1472&height=1068)
+![](https://media.discordapp.net/attachments/920418592820957228/920559294917783582/Screen_Shot_2021-12-14_at_10.13.35_PM.png?width=1470&height=1069)
