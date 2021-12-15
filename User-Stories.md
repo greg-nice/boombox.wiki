@@ -147,17 +147,6 @@ As a logged-in user, I want to be able to delete my playlist.
 
 ***
 
-## Search
-
-***Searching for Songs/Playlists***
-**User Story**
-As a user, I want to be able to use a search box to search for songs and playlists.
-**Acceptance Criteria**
-- [ ] I can enter search terms in a search box and the browser will display matching songs and playlists.
-- [ ] I can view matching songs and playlists by clicking the displayed results.
-
-***
-
 ## Follows
 
 ***Following a Playlist***
@@ -183,6 +172,19 @@ As a user, I want to be able to use a search box to search for songs and playlis
 
 **Acceptance Criteria**
 - [ ] 
+
+***
+
+## Search
+
+***Searching for Songs/Playlists***
+**User Story**
+As a user, I want to be able to use a search box to search for songs and playlists.
+**Acceptance Criteria**
+- [ ] I can enter search terms in a search box and the browser will display matching songs and playlists.
+- [ ] I can view matching songs and playlists by clicking the displayed results.
+
+
 
 
 
