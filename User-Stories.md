@@ -151,25 +151,31 @@ As a logged-in user, I want to be able to delete my playlist.
 
 ***Following a Playlist***
 **User Story**
-
+As a logged-in user, I want to be able to follow another user's playlist.
 **Acceptance Criteria**
-- [ ] 
+- [ ] When viewing another user's profile page, I am able to see a list of their public playlists.
 
 ***Unfollowing a Playlist***
 **User Story**
-
+As a logged-in user, I want to be able to unfollow another user's playlist.
 **Acceptance Criteria**
 - [ ] 
 
 ***Following another User***
 **User Story**
-
+As a logged-in user, I want to be able to follow another user.
 **Acceptance Criteria**
 - [ ] 
 
 ***Unfollowing another User***
 **User Story**
+As a logged-in user, I want to be able to unfollow another user.
+**Acceptance Criteria**
+- [ ] 
 
+***Dropping a follower***
+**User Story**
+As a logged-in user, I want to be able to drop another user from following me.
 **Acceptance Criteria**
 - [ ] 
 
