@@ -166,8 +166,6 @@ As a user, I want to be able to use a search box to search for songs and playlis
 **Acceptance Criteria**
 - [ ] 
 
-***
-
 ***Unfollowing a Playlist***
 **User Story**
 
