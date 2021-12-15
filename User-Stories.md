@@ -154,30 +154,41 @@ As a logged-in user, I want to be able to delete my playlist.
 As a logged-in user, I want to be able to follow another user's playlist.
 **Acceptance Criteria**
 - [ ] When viewing another user's profile page, I am able to see a list of their public playlists.
+- [ ] Whenever I am able to view another user's public playlist, a link/button appears that allows me to follow that playlist.
+- [ ] Other users' playlists that I follow are displayed in my playlist library.
 
 ***Unfollowing a Playlist***
 **User Story**
 As a logged-in user, I want to be able to unfollow another user's playlist.
 **Acceptance Criteria**
-- [ ] 
+- [ ] Whenever I am able to view another user's public playlist, I can access a button that allows me to unfollow that playlist.
+- [ ] Other user's playlists that I unfollow are no longer displayed in my playlist library.
 
 ***Following another User***
 **User Story**
 As a logged-in user, I want to be able to follow another user.
 **Acceptance Criteria**
-- [ ] 
+- [ ] When viewing another user's profile page, I can access a button that allows me to follow that user.
+- [ ] When I am following a user, a button appears on their profile page indicating that I follow them.
+- [ ] From my profile page I am able to access a link to a page that displays a list of users I follow.
 
 ***Unfollowing another User***
 **User Story**
 As a logged-in user, I want to be able to unfollow another user.
 **Acceptance Criteria**
-- [ ] 
+- [ ] When viewing the profile page of a user I follow, I can access a button that allows me to unfollow that user.
+- [ ] When I am not following a user, a button appears on their profile page indicating that I do not follow them.
+
+**Being followed by another User**
+- [ ] Another logged-in user is able to view my profile page and access a button that allows them to follow me.
+- [ ] When I am not following a user, a button appears on their profile page indicating that I do not follow them.
+- [ ] From my profile page I am able to access a link to a page that displays a list of users who follow me.
 
 ***Dropping a follower***
 **User Story**
-As a logged-in user, I want to be able to drop another user from following me.
+As a logged-in user, I want to be able to force another user who follows me to stop following me.
 **Acceptance Criteria**
-- [ ] 
+- [ ] From the profile page of a user who follows me, I am able to access a button that allows me to drop myself from their following list.
 
 ***
 
