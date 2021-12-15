@@ -164,6 +164,14 @@ As a logged-in user, I want to be able to unfollow another user's playlist.
 - [ ] Whenever I am able to view another user's public playlist, I can access a button that allows me to unfollow that playlist.
 - [ ] Other user's playlists that I unfollow are no longer displayed in my playlist library.
 
+***Follawable Playlist***
+**User Story**
+As a logged-in user, I want to be able to have my public playlists be followed by other users.
+**Acceptance Criteria**
+- [ ] When another logged-in user is viewing my profile page, they are able to see a list of my public playlists.
+- [ ] Whenever another logged-in user is able to see my public playlist, a link/button appears that allows them to follow it.
+- [ ] My playlists that other users' follow are displayed in their playlist library.
+
 ***Following another User***
 **User Story**
 As a logged-in user, I want to be able to follow another user.
@@ -179,7 +187,9 @@ As a logged-in user, I want to be able to unfollow another user.
 - [ ] When viewing the profile page of a user I follow, I can access a button that allows me to unfollow that user.
 - [ ] When I am not following a user, a button appears on their profile page indicating that I do not follow them.
 
-**Being followed by another User**
+***Being followed by another User***
+As a logged-in user, I want to be able to be followed by another user.
+**Acceptance Criteria**
 - [ ] Another logged-in user is able to view my profile page and access a button that allows them to follow me.
 - [ ] When I am not following a user, a button appears on their profile page indicating that I do not follow them.
 - [ ] From my profile page I am able to access a link to a page that displays a list of users who follow me.
